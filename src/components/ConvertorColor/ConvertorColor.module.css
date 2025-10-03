@@ -1,0 +1,21 @@
+.form_color {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: whitesmoke;
+}
+
+.input_color {
+    font-size: 50px;
+    text-align: center;
+}
+
+.div_color {
+    font-size: 50px;
+    background-color: rgba(0, 0, 0, 0.5);
+    color: white;
+    text-align: center;
+}
+
